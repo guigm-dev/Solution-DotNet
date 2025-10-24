@@ -1,0 +1,1 @@
+[{"Id":1,"Nome":"Guilherme","DataNascimento":"1994-11-12","DataCadastro":"2025-08-05T17:54:30.301678-03:00","Desconto":10},{"Id":2,"Nome":"Gabriel","DataNascimento":"1996-04-22","DataCadastro":"2025-08-05T17:58:59.1473878-03:00","Desconto":10}]
